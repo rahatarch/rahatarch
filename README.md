@@ -25,7 +25,7 @@
 - ⚙️ **Brud Code**: ![VS Code installs](https://vsmarketplacebadges.dev/installs-short/akkhar-labs.brud.svg?style=flat-square&color=FF6F00&label=installs) on the VS Code Marketplace, free; patched 467 files with 0 failures on Truck Pai's production codebase.
 - 📄 **Research papers**: [HashedContext](https://doi.org/10.5281/zenodo.23668957) (up to 88.7% less GPU KV-cache per agent and 3.6× more agent turns per hour in simulation) and [ZRCP](https://doi.org/10.5281/zenodo.21955969), both preprints archived on Zenodo with permanent DOIs.
 - 🧾 **Co-author of an accepted protocol extension**: ASM Trust Delta Receipt v0.1. My design additions were merged and are cited in the ASM paper.
-- 🧠 **Praised by a Google DeepMind researcher** (founding team, Gemini Deep Research) judging the hackathon where I built Aura-Arc ([source](https://lablab.ai/ai-hackathons/nano-payments-arc/akkhar-labs/aura-arc-the-economic-os-for-the-agentic-frontier)).
+- 🧠 **Praised by a Google DeepMind researcher** (founding team, Gemini Deep Research) judging the hackathon where I built Aura-Arc ([source](https://lablab.build/ai-hackathons/nano-payments-arc/akkhar-labs/aura-arc-the-economic-os-for-the-agentic-frontier)).
 - 🔣 **Designed a 16-bit CPU instruction set in Bengali**, with my own assembler and simulator that run it end to end.
 
 ---
@@ -122,12 +122,12 @@ I also defined **Akkhar-Hex**, a Bengali hexadecimal notation (০–৯, ক–
 I designed, built, and continuously develop the entire technical platform **solo**, as a single proprietary monorepo: **7 Flutter apps, 25+ Node.js modules, a Go microservice, and PostgreSQL**. It runs in production, is upgraded daily, and serves **~1,500 active users and drivers**. It's my largest project.
 
 ### 🧠 Aura-Arc: economic OS for AI agents (hackathon)
-[Repo](https://github.com/Akkhar-Labs/aura-arc) · [Project page](https://lablab.ai/ai-hackathons/nano-payments-arc/akkhar-labs/aura-arc-the-economic-os-for-the-agentic-frontier) · lablab.ai *Agentic Economy on Arc*
+[Repo](https://github.com/Akkhar-Labs/aura-arc) · [Project page](https://lablab.build/ai-hackathons/nano-payments-arc/akkhar-labs/aura-arc-the-economic-os-for-the-agentic-frontier) · lablab.build *Agentic Economy on Arc*
 
 A deterministic C++17 core compiled to WebAssembly, Circle USDC nanopayments on Arc, a 3-way escrow handshake, and Supabase-backed crash recovery, with a Next.js 15 front end.
 
 > *"Wild execution from a solo 16-year-old: deterministic C++17 core compiled to WebAssembly for financial atomicity off the JS main thread, plus a 3-way ASE handshake for trust-gap escrow and a Wasm/Supabase rehydration story for crash recovery. The unit-economics framing ($0.005 task vs $0.15 gas) is exactly the Arc pitch. Impressive."*
-> — **[Naman Goyal](https://namangoyal.com)**, Researcher at Google DeepMind · [source](https://lablab.ai/ai-hackathons/nano-payments-arc/akkhar-labs/aura-arc-the-economic-os-for-the-agentic-frontier)
+> — **[Naman Goyal](https://namangoyal.com)**, Researcher at Google DeepMind · [source](https://lablab.build/ai-hackathons/nano-payments-arc/akkhar-labs/aura-arc-the-economic-os-for-the-agentic-frontier)
 >
 > <sub>(I was actually 15 when I built it.)</sub>
 
