@@ -6,7 +6,7 @@ One random evening when I was 15, I designed a computer's most basic instruction
 
 I also build:
 
-- 🚚 The apps behind a trucking platform with about 1,500 active users and drivers.
+- 🚚 The apps behind a truck marketplace with about 1,500 active users and drivers.
 - 🧩 A way to let AI help you without handing it your whole computer.
 
 ---
@@ -40,11 +40,11 @@ The instructions are called **Nirdeshika-16**. The whole project is **Ekushey**,
 
 **[See the whole project →](https://github.com/Akkhar-Labs/project-ekushey)**
 
-### 🚚 The trucking platform
+### 🚚 The truck marketplace
 
-**[Truck Pai](https://truckpai.com)** moves things around Bangladesh by truck. I co-founded it.
+**[Truck Pai](https://truckpai.com)** is an online marketplace for trucks in Bangladesh. If you need something moved, it connects you directly with a truck driver. We don't own a single truck. I co-founded it.
 
-It runs on seven apps. The entire engineering team is one human.
+The entire engineering team is one human.
 
 Hi.
 
