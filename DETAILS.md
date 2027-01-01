@@ -26,7 +26,7 @@
 - 📄 **Research papers**: [HashedContext](https://doi.org/10.5281/zenodo.23668957) (up to 88.7% less GPU KV-cache per agent and 3.6× more agent turns per hour in simulation) and [ZRCP](https://doi.org/10.5281/zenodo.21955969), both preprints archived on Zenodo with permanent DOIs.
 - 🧾 **Co-author of an accepted protocol extension**: ASM Trust Delta Receipt v0.1. My design additions were merged and are cited in the ASM paper.
 - 🧠 **Praised by a Google DeepMind researcher** (founding team, Gemini Deep Research) judging the hackathon where I built Aura-Arc ([source](https://lablab.build/ai-hackathons/nano-payments-arc/akkhar-labs/aura-arc-the-economic-os-for-the-agentic-frontier)).
-- 🔣 **Designed a 16-bit CPU instruction set in Bengali**, with my own assembler and simulator that run it end to end.
+- 🔣 **Designed a 16-bit CPU instruction set in Bengali**, with my own assembler and simulator that run it end to end. You can [run it in your browser](https://matrikaos.akkharlabs.com).
 
 ---
 
@@ -113,14 +113,21 @@ The bottom of that stack already exists and runs:
 
 | Layer | What I built | Engineering it demonstrates |
 |---|---|---|
-| [**Nirdeshika-16**](https://github.com/Akkhar-Labs/Nirdeshika-16) | A 16-bit load/store CPU **instruction set architecture**, specified entirely in Bengali (32-page spec, v1.0). Hardware design, not software. | Instruction encoding, register file, addressing modes, cycle timing |
+| [**Nirdeshika-16**](https://github.com/Akkhar-Labs/Nirdeshika-16) | A 16-bit load/store CPU **instruction set architecture**, specified entirely in Bengali (37-page spec, v1.0). Hardware design, not software. | Instruction encoding, register file, addressing modes, cycle timing |
 | [**Boyon**](https://github.com/Akkhar-Labs/Boyon) | Two-pass assembler in C for Bengali assembly language | Lexing Unicode in C, symbol tables, label resolution, binary emission |
 | [**Shimu**](https://github.com/Akkhar-Labs/Shimu) | Instruction-level CPU simulator in C | Fetch–decode–execute loop, 64 KB memory model, flags, fault handling |
-| [**Nirdeshika SDK**](https://github.com/Akkhar-Labs/nirdeshika-sdk) | Unified toolchain: `nirdeshika --compute program.বয়ন` | Toolchain design, CMake builds |
+| [**Nirdeshika SDK**](https://github.com/Akkhar-Labs/nirdeshika-sdk) | Unified toolchain: `nirdeshika --compute program.বয়ন`, on [npm](https://www.npmjs.com/package/nirdeshika) for Windows, macOS and Linux, and as an APT package | Toolchain design, CMake builds, C compiled to WebAssembly |
+| [**MatrikaOS preview**](https://matrikaos.akkharlabs.com) | A desktop in the browser to write and run Bengali assembly, with an editor, a step-by-step processor view and a terminal | Window manager, a JavaScript assembler and CPU tested byte for byte against Boyon and Shimu |
 
 #### Run the Bengali program yourself
 
-You need `git`, `make` and `gcc` on Linux, macOS or WSL.
+The quickest way needs nothing installed: open **[matrikaos.akkharlabs.com](https://matrikaos.akkharlabs.com)**, type the program and press চালান. With Node.js 18 or later, on any OS, it's one command:
+
+```bash
+npx nirdeshika --demo
+```
+
+To build everything from source instead, you need `git`, `make` and `gcc` on Linux, macOS or WSL.
 
 ```bash
 git clone https://github.com/Akkhar-Labs/Boyon
@@ -143,7 +150,7 @@ cat সিমুলেটর_ফলাফল.txt
 
 The report shows `৪০` (40).
 
-I also defined **Akkhar-Hex**, a Bengali hexadecimal notation (০–৯, ক–চ). Next on the roadmap: a Bengali character encoding, 32/64-bit ISAs, the **Kotha** programming language, the **BAPS** kernel, and **Matrika OS**.
+I also defined **[Akkhar-Hex](https://github.com/akkhar-labs/akkhar-hex)**, a Bengali hexadecimal notation (০–৯, ক–চ), now with its own formal specification (v1.0.0). Next on the roadmap: a Bengali character encoding, 32/64-bit ISAs, the **Kotha** programming language, the **BAPS** kernel, and **Matrika OS**.
 
 ### 🚚 Truck Pai: logistics platform, Bangladesh
 [truckpai.com](https://truckpai.com) · Co-founder, Lead Engineer & CTO

@@ -34,6 +34,8 @@ Here's what telling it to add two numbers looks like:
 
 It answers **৪০**, which is 40.
 
+You can try it yourself, right now, in your browser: **[matrikaos.akkharlabs.com](https://matrikaos.akkharlabs.com)**. Type those four lines and press **চালান** (Run).
+
 You can't hold it in your hand yet, because it runs as a simulation inside a regular computer. But it works, and it's arguably the world's first publicly documented set of processor instructions in Bengali. I searched and found nothing earlier. If you know of one, [tell me](mailto:rahatarch@akkharlabs.com).
 
 The instructions are called **Nirdeshika-16**. The whole project is **Ekushey**, which means "twenty-one", after that day in 1952.
@@ -88,7 +90,7 @@ I can build things. What I don't have, from a 10th-grade classroom in Bangladesh
 
 ### Want to go deeper?
 
-- **[Run the Bengali program yourself.](https://github.com/rahatarch/rahatarch/blob/HEAD/DETAILS.md#run-the-bengali-program-yourself)** Takes a few minutes if you're comfortable with a terminal.
+- **[Run the Bengali program yourself.](https://matrikaos.akkharlabs.com)** Right in your browser, or with one command: `npx nirdeshika --demo`.
 - **[Why does AI keep rereading things it has already read?](https://doi.org/10.5281/zenodo.23668957)** My research on making it stop, tested in simulation so far.
 - **[Show me the technical version.](https://github.com/rahatarch/rahatarch/blob/HEAD/DETAILS.md)** How everything works, with the numbers and papers.
 
